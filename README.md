@@ -1,43 +1,63 @@
-<!-- Animated Header -->
+<!-- Vibrant Neon Gradient Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0284C7&height=210&section=header&text=Parth%20Lalit&fontSize=54&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=AI%20Systems%20%E2%80%A2%20Data%20%26%20Business%20Analytics%20%E2%80%A2%20Strategy&descAlignY=62&descSize=16&descColor=CBD5E1" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:059669,50:06B6D4,100:7C3AED&height=210&section=header&text=Parth%20Lalit&fontSize=56&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=AI%20Systems%20%7C%20Data%20and%20Business%20Analytics%20%7C%20Strategy&descAlignY=63&descSize=16&descColor=ECFEFF" width="100%" />
 </p>
 
-<!-- Animated Typing Subheader -->
+<!-- Neon Terminal Typing Animation -->
 <p align="center">
   <a href="https://github.com/unpaid-npc">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+AI+systems+and+data-driven+tools;Combining+engineering+with+business+analytics+%26+strategy;Currently+building+HireLoop+AI" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=00F5A0&center=true&vCenter=true&width=760&lines=%3E_Building+AI+systems+and+data-driven+tools;%3E_Combining+engineering+with+business+analytics+and+strategy;%3E_Currently+shipping+HireLoop+AI" alt="Typing SVG" />
   </a>
 </p>
 
-<!-- Connect Buttons -->
+<!-- Glowing Social & Counter Badges -->
 <p align="center">
   <a href="https://www.linkedin.com/in/parthlalit">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:parthlalit377@gmail.com">
-    <img src="https://img.shields.io/badge/Email-parthlalit377%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-parthlalit377%40gmail.com-059669?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
+  <img src="https://komarev.com/ghpvc/?username=unpaid-npc&label=PROFILE+VIEWS&color=7C3AED&style=for-the-badge" alt="Profile Views" />
+</p>
+
+<br/>
+
+<!-- 3D Isometric City-Block Contribution Graph -->
+<h2 align="center">🌆 3D Contribution Skyline</h2>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
+    <img src="./profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D City Block Contributions" />
+  </picture>
 </p>
 
 ---
 
-### 🚀 Currently Working On
+## ⚡ Currently Building
 
 <table>
   <tr>
     <td>
-      <h3><a href="https://github.com/unpaid-npc/hireloop-ai">HireLoop AI</a></h3>
+      <h3>🚀 <a href="https://github.com/unpaid-npc/hireloop-ai">HireLoop AI</a></h3>
       <p>
-        <img src="https://img.shields.io/badge/Status-Active-10B981?style=flat-square" alt="Active" />
-        <img src="https://img.shields.io/badge/AI%20Automation-38BDF8?style=flat-square" alt="AI Automation" />
-        <img src="https://img.shields.io/badge/Human--in--the--Loop-0F172A?style=flat-square" alt="HITL" />
+        <img src="https://img.shields.io/badge/STATUS-ACTIVE%20BUILD-00F5A0?style=flat-square&labelColor=090D16" alt="Active" />
+        <img src="https://img.shields.io/badge/AI%20AUTOMATION-06B6D4?style=flat-square" alt="AI Automation" />
+        <img src="https://img.shields.io/badge/HUMAN--IN--THE--LOOP-7C3AED?style=flat-square" alt="HITL" />
+        <img src="https://img.shields.io/badge/GUARDRAILS-F59E0B?style=flat-square" alt="Guardrails" />
       </p>
       <p>
-        Human-in-the-loop career application automation built with a verified <b>Document Vault</b> and strict fact-checking guardrails.
+        Human-in-the-loop career application automation powered by a verified <b>Document Vault</b> and strict fact-checking guardrails.
       </p>
       <p>
-        🔗 <b>Core Engine:</b> <a href="https://github.com/unpaid-npc/hireloop-career-engine">hireloop-career-engine</a>
+        <a href="https://github.com/unpaid-npc/hireloop-ai">
+          <img src="https://img.shields.io/badge/View_App_Repo-00F5A0?style=flat-square&logo=github&logoColor=090D16" alt="HireLoop Repo" />
+        </a>
+        <a href="https://github.com/unpaid-npc/hireloop-career-engine">
+          <img src="https://img.shields.io/badge/View_Career_Engine-06B6D4?style=flat-square&logo=github&logoColor=090D16" alt="Career Engine Repo" />
+        </a>
       </p>
     </td>
   </tr>
@@ -45,47 +65,54 @@
 
 ---
 
-### 🛠️ Previously Built
+## 🛠️ Featured Builds
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/unpaid-npc/Institutional-Trading-Intelligence-ITI">Institutional Trading Intelligence (ITI)</a></h3>
+      <h3>📈 <a href="https://github.com/unpaid-npc/Institutional-Trading-Intelligence-ITI">Institutional Trading Intelligence</a></h3>
       <p>
-        <img src="https://img.shields.io/badge/Quant%20Finance-6366F1?style=flat-square" alt="Quant Finance" />
-        <img src="https://img.shields.io/badge/Risk%20Analytics-0F172A?style=flat-square" alt="Risk Analytics" />
+        <img src="https://img.shields.io/badge/QUANT%20FINANCE-10B981?style=flat-square" alt="Quant Finance" />
+        <img src="https://img.shields.io/badge/VaR%20%2F%20CVaR-06B6D4?style=flat-square" alt="Risk Analytics" />
       </p>
       <p>
         Quantitative finance and risk-analytics workstation using real historical OHLCV data, VaR/CVaR modeling, and zero-look-ahead backtesting.
       </p>
+      <a href="https://github.com/unpaid-npc/Institutional-Trading-Intelligence-ITI">
+        <img src="https://img.shields.io/badge/Explore_ITI-10B981?style=flat-square&logo=github&logoColor=090D16" alt="Explore ITI" />
+      </a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/unpaid-npc/AetherSim">AetherSim</a></h3>
+      <h3>🛸 <a href="https://github.com/unpaid-npc/AetherSim">AetherSim</a></h3>
       <p>
-        <img src="https://img.shields.io/badge/Reinforcement%20Learning-8B5CF6?style=flat-square" alt="RL" />
-        <img src="https://img.shields.io/badge/3D%20Simulation-0F172A?style=flat-square" alt="3D Simulation" />
+        <img src="https://img.shields.io/badge/PPO%20NEURAL%20NET-A855F7?style=flat-square" alt="RL" />
+        <img src="https://img.shields.io/badge/1%3A1%203D%20SIM-EC4899?style=flat-square" alt="3D Sim" />
       </p>
       <p>
-        1:1 scale 3D aerospace flight and PPO neural-network simulator.
+        1:1 scale 3D aerospace flight and PPO neural-network simulator engineered for autonomous control experiments.
       </p>
+      <a href="https://github.com/unpaid-npc/AetherSim">
+        <img src="https://img.shields.io/badge/Explore_AetherSim-A855F7?style=flat-square&logo=github&logoColor=FFFFFF" alt="Explore AetherSim" />
+      </a>
     </td>
   </tr>
 </table>
 
 ---
 
-### 📊 GitHub Activity
+## 🧰 Core Stack & Streak
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=unpaid-npc&show_icons=true&bg_color=0D1117&border_color=1E293B&title_color=38BDF8&icon_color=38BDF8&text_color=CBD5E1&border_radius=8" height="165" alt="GitHub Stats" />
-  <img src="https://streak-stats.demolab.com?user=unpaid-npc&background=0D1117&border=1E293B&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=CBD5E1&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=94A3B8&border_radius=8" height="165" alt="GitHub Streak" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,nodejs,git,github,vscode,postman&theme=dark" alt="Tech Stack" />
 </p>
 
+<br/>
+
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=unpaid-npc&bg_color=0D1117&color=94A3B8&line=38BDF8&point=F8FAFC&area=true&area_color=38BDF8&hide_border=false&custom_title=Contribution%20Activity" width="100%" alt="Activity Graph" />
+  <img src="https://streak-stats.demolab.com?user=unpaid-npc&background=090D16&border=00F5A0&stroke=1E293B&ring=00F5A0&fire=00D9F5&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00F5A0&sideLabels=00D9F5&dates=94A3B8&border_radius=10" alt="GitHub Streak" />
 </p>
 
-<!-- Footer Wave -->
+<!-- Neon Footer Wave -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,50:1E293B,100:0F172A&height=100&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:06B6D4,100:059669&height=100&section=footer" width="100%" />
 </p>
